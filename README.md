@@ -199,7 +199,7 @@ discriminator. The backend config fields are flattened next to `id` / `kind`;
             input_transform: "${arguments}"
           - id: summarize
             kind: transform
-            expression: "{ 'first_day': steps.report.response.rows[0] }"
+            expression: "{ 'first_day': steps.report.output.response.rows[0] }"
 ```
 
 ### As a resource
